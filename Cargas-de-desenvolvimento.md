@@ -32,7 +32,7 @@ Gerenciar conexões, salas e o fluxo de dados, realizando a integração entre o
 
 ---
 
-## 🎨 Dev 3: UI/UX Engineer (Engenheiro de Interface)
+## Dev 3: UI/UX Engineer (Engenheiro de Interface)
 
 **Missão:**  
 Projetar e implementar todos os elementos de interface que não fazem parte direta da mesa de jogo.
@@ -51,7 +51,7 @@ Projetar e implementar todos os elementos de interface que não fazem parte dire
   - Design consistente dos botões e feedback visual  
 
 
-## 🖼️ Dev 3: Gameplay Renderer (Renderizador de Mesa)
+## Dev 3: Gameplay Renderer (Renderizador de Mesa)
 
 **Missão:**  
 Responsável por materializar o jogo na tela, focando exclusivamente no ambiente visual onde as peças são renderizadas.
